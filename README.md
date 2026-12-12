@@ -1,8 +1,10 @@
 # KNUCKLE-JOINT--ASSEMBLY
-# EXPERIMENT: KNUCKLE JOINT ASSEMBLY
 
 ## 1. AIM
 To design and assemble a Knuckle Joint using Autodesk Fusion 360.
+Name:AMRITHA VARSHINI M
+REGISTER NO:212224250002
+
 
 ## 2. SOFTWARE REQUIRED
 Autodesk Fusion 360 (2026).
