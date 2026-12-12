@@ -57,6 +57,13 @@ A knuckle joint connects two rods subjected to tensile forces. The single eye fi
 ## 8. RESULT
 
 The Knuckle Joint was successfully designed and assembled using Autodesk Fusion 360.
-![Uploading Screenshot 2026-12-12 102547.png…]()
+
+<img width="1912" height="757" alt="Screenshot 2026-12-12 102547" src="https://github.com/user-attachments/assets/747a13df-819a-4822-9401-f8f212713787" />
+
+
+
+
+
+
 
 
