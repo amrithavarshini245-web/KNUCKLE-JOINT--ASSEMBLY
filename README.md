@@ -2,7 +2,9 @@
 
 ## 1. AIM
 To design and assemble a Knuckle Joint using Autodesk Fusion 360.
+
 Name:AMRITHA VARSHINI M
+
 REGISTER NO:212224250002
 
 
